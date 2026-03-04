@@ -1,0 +1,6 @@
+nascimento = int(input("Ano de nascimento: "))
+ano = int(input("Ano atual: "))
+idade = (ano - nascimento)
+print("Idade atual: ", idade)
+F= (idade + 17)
+print("Idade daqui 17 anos: ", F)
